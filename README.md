@@ -50,11 +50,17 @@ A lightweight Debian-based GNU/Linux distribution with a nostalgic Xfce desktop 
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hazeyn0644/Hazeyn0644/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hazeyn0644/Hazeyn0644/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Hazeyn0644/Hazeyn0644/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
+  
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="https://hazeyn0644.github.io/Hazeyn0644/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+          srcset="https://hazeyn0644.github.io/Hazeyn0644/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake"
+       src="https://hazeyn0644.github.io/Hazeyn0644/github-contribution-grid-snake.svg"
+       width="100%" />
+</picture>
+
 </p>
 
 ## 📫 Find Me
